@@ -1,0 +1,33 @@
+#container {
+    max-width: 50em;
+    margin: auto;
+    padding-top: 50px;
+  }
+#in {
+  border: 1px solid rgb(192, 192, 192);
+  margin: 0 0 .25em;
+  width: 100%;
+  font-size: 120%;
+  box-sizing: border-box;
+  border-radius: 5px;
+}
+#out {
+  font-size: 120%;
+  margin-top: .75em;
+  border: 1px solid grey;
+  min-height: 1.5em;
+  border-radius: 5px;
+}
+
+.btn {
+  width: 100%;
+  height: 50px;
+  border: none;
+  outline: none;
+  color: #fff;
+  background: rgb(0, 124, 0);
+  cursor: pointer;
+  position: relative;
+  z-index: 0;
+  border-radius: 10px;
+}
