@@ -3,31 +3,49 @@
     margin: auto;
     padding-top: 50px;
   }
+
+
+#question{
+  font-size: x-large;
+  display: inline-block;
+}
+
 #in {
   border: 1px solid rgb(192, 192, 192);
   margin: 0 0 .25em;
-  width: 100%;
-  font-size: 120%;
+  display: block;
+  width: 28em;
+  font-size: x-large;
   box-sizing: border-box;
   border-radius: 5px;
+  resize: none;
 }
 #out {
-  font-size: 120%;
+  font-size: x-large;
   margin-top: .75em;
   border: 1px solid grey;
   min-height: 1.5em;
   border-radius: 5px;
+  display:block;
 }
 
-.btn {
-  width: 100%;
+#outHolder{
+  font-size: x-large;
+  margin-top: .75em;
+  min-height: 1.5em;
+  display:block;
+  float: right;
+}
+
+#btn {
+  width: 50%;
   height: 50px;
   border: none;
   outline: none;
   color: #fff;
-  background: rgb(0, 124, 0);
+  background: rgb(2,0,36);
+  background: linear-gradient(236deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
   cursor: pointer;
-  position: relative;
-  z-index: 0;
   border-radius: 10px;
+ 
 }

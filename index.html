@@ -2,7 +2,7 @@
 <html>
     <head>
 
-        <title>IOSMI </title>
+        <title>IOSMI</title>
 
         <meta charset="utf-8">  
         <meta http-equiv="x-ua-compatible" content="ie=edge">
@@ -16,21 +16,68 @@
         <!--Styles-->
         <link rel="stylesheet" href="main.css">
 
-        <!--JS-->        
-        <script type="text/javascript" src="main.js" ></script>
 
     </head>
     <body>
 
         <div id="container">
 
-            <textarea id="in" placeholder="Enter LaTeX here..." rows="1" cols="10"></textarea>
+            
+            <div style=" display:inline-block; padding-right:6%; font-weight:bold;">THEOREM</div>
 
-            <button class="btn" onclick="convert()">CONVERT</button>
+            <div id="question">
+                <p>For all n : $${\sum_{i=0}^n i = \frac{n(n+1)}{2}}$$</p>
+            </div>
 
-            <div id="out"></div>
+            
+            <div style="display: grid; grid-template-columns: 30% 70%;">
+                
+                <p style="font-size: x-large;">$${\sum_{i=0}^0 i = }$$</p>
+
+                <div id="outHolder">
+                    <div id="out"></div>
+                </div>
+                
+
+                <span style="width: 50px;"></span>
+    
+                <div>
+
+                    <textarea id="in"  placeholder="Enter LaTeX here..." ></textarea>
+    
+                    <button id="btn" onclick="verify()">CHECK </button>
+                </div>
+
+            </div>
+
+            <!-- -------------------------------------------------------------- -->
+
+            <div style="display: grid; grid-template-columns: 30% 70%;">
+                
+                <p style="font-size: x-large;">$${\sum_{i=0}^{n+1} i = }$$</p>
+
+                <div id="outHolder">
+                    <div id="out"></div>
+                </div>
+                
+
+                <span style="width: 50px;"></span>
+    
+                <div>
+
+                    <textarea id="in"  placeholder="Enter LaTeX here..." ></textarea>
+    
+                    <button id="btn" onclick="verify()">CHECK </button>
+                </div>
+
+            </div>
+
+            
 
         </div>
 
+       
+        <!--JS-->        
+        <script type="text/javascript" src="main.js" ></script>
     </body>
 </html>
